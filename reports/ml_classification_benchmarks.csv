@@ -1,0 +1,5 @@
+Model,Accuracy,Precision,Recall,F1 Score,ROC-AUC
+Random Forest Classifier,0.868,0.742,0.75,0.746,0.901
+Logistic Regression,0.868,0.811,0.638,0.714,0.899
+HistGradientBoosting Classifier,0.866,0.785,0.66,0.717,0.898
+Persistence Baseline (Rain Today -> Tomorrow),0.86,0.729,0.729,0.729,
